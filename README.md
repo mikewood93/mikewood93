@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+- 🔭 I’m currently working on obtaining my master of science degree in data science!
+- 🌱 I’m currently learning methods to determine causality such as matching, CATE, IV, Event Studies, and fixed effects!
+- 📫 How to reach me:
+  - michael_woodworth@outlook.com
+  - 512-917-0387
 <!--
 **mikewood93/mikewood93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
